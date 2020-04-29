@@ -1,5 +1,6 @@
 - - - -
-This is a list of Lua classes defined for RCEngine
+This is a list of Lua classes defined for RCEngine\
+These are all case-sensitive!
 - - - -
 ### WeaponInfo
 - **name**
@@ -75,7 +76,7 @@ Top-Left is 0, 0
   - Image's RCEngine ID, cannot be changed.
 - **Text**
   - Current displayed text.
-- **Font**
+- **font**
   - Text Font.
 - **x**
   - X position on the HUD.
