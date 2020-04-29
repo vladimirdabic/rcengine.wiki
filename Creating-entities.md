@@ -52,4 +52,4 @@ Entity "Guard"
 
 You can use entities to make shootable objects as well, there will be an example here later on.
 
-To see what these actions do go look at the list of Action Functions
+To see what these actions do go look at the list of [Action functions](https://github.com/vladimirdabic/rcengine/wiki/Action-Functions)
