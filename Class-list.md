@@ -96,4 +96,15 @@ Top-Left is 0, 0
 - **SetColor(\<red\>, \<green\>, \<blue\>)**
   - Changes the text's color.
 - - - -
-
+### TriggerInfo
+- **action**
+  - The trigger action. This is specified from the editor.
+- **args**
+  - The trigger arguments. This is specified from the editor.
+- **multiple**
+  - **0** - The trigger can be triggered only once.\
+**1** - The trigger can be triggered multiple times.
+- **id**
+  - _This is optional_\
+The trigger's ID. This is specified from the editor.
+- - - -
