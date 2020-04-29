@@ -36,11 +36,11 @@ Here you can define simple objects.
 
 To add a object click 'Add' then click on the new object.
 
-There are two more properties, Editor Icon and Object Texture.
-
+Properties:
 * **Object Name** - The object's name. You can change this and make sure to hit enter when changing the name!
 * **Editor Icon** - How the object appears in the Editor. You cannot make your own icons.
-* **Object Texture** - How the object appears in game. You can pick any sprite you put in the folder textures\sprites
+* **Object Texture** - How the object appears in game. You can pick any sprite you put in the folder textures\sprites.
+* **Solid** - Should the object stop the player from walking into it.
 
 ## Other
 In this tab you can place engine defined objects. You can edit properties for each object by right clicking an object in the level and clicking 'Edit Properties'
