@@ -9,3 +9,4 @@
 * [Defining Entities](https://github.com/vladimirdabic/rcengine/wiki/Creating-entities)
 ## Other
 * [Action functions](https://github.com/vladimirdabic/rcengine/wiki/Action-Functions)
+* [Flags](https://github.com/vladimirdabic/rcengine/wiki/Flags)
