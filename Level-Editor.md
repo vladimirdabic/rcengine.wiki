@@ -43,6 +43,6 @@ There are two more properties, Editor Icon and Object Texture.
 * **Object Texture** - How the object appears in game. You can pick any sprite you put in the folder textures\sprites
 
 ## Other
-In this tab you can place engine defined objects. You can edit properties for each object by right clicking it in the level and clicking 'Edit Properties'
+In this tab you can place engine defined objects. You can edit properties for each object by right clicking an object in the level and clicking 'Edit Properties'
 
 ![](https://github.com/vladimirdabic/rcengine/blob/master/wikipng/RCEditor_Beta_NoLgS4x57s.png)
