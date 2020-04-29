@@ -26,6 +26,8 @@ An instruction changes how the next elements will be treated.
   - Changes the graphic used to indicate the currently selected menu item in a ListMenu. The coordinates provided are offsets from the current menu item.
 * **StaticText "\<text\>" [, "\<fcolor\>"]**
   - Displays non-interactive text.
+* **StaticCenteredText "\<text\>" [, "\<fcolor\>"]**
+  - Displays non-interactive text that's centered horizontally.
 * **Control "\<label\>", "\<action\>"**
   - For changing key bindings.
 * **Option "\<label\>", "\<EVAR\>", "\<OptionValue reference\>"**
@@ -38,6 +40,13 @@ An instruction changes how the next elements will be treated.
   - "label" assigns a textual selector to open "menu block reference" menu
 * **Submenu "\<label\>", "\<menu block reference\>"**
   - Same as TextItem
+* **Background "\<graphic\>", "\<music\>"**
+  - Sets the background image and plays the specified music.\
+Putting "**-**" as the graphic will set the background to black.\
+Putting "**--**" as the graphic will keep the last background image.
+* **ClickSound "\<sound\>"**
+  - This changes the sound that plays when you click on an item in the menu.\
+Putting " " will clear the sound.
 
 ### Engine Commands
 * **quit**
