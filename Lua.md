@@ -103,3 +103,34 @@ The bullet does the same damage as the player's current weapon.\
 
 \
 **Level Functions:**
+- **RCEngine.SpawnWeapon(\<x\>, \<y\>, "\<weapon\>", "\<graphic\>")**
+  - Spawns a weapon at **x**, **y** with the specified graphic.\
+The graphic must be in **textures\sprites**
+- **RCEngine.SpawnAmmo(\<x\>, \<y\>, "\<weapon\>", "\<graphic\>", \<amount\>)**
+  - Spawns ammo at **x**, **y** with the graphic **graphic**.\
+The **amount** is how much ammo you get when picked up.\
+The graphic must be in **textures\sprites**\
+**Note**: You can't put an ammo type instead of the weapon, picking up ammo for that weapon will give you the ammo type the weapon uses.
+- **RCEngine.SpawnObject(\<x\>, \<y\>, "\<graphic\>", \<true/false\>)**
+  - Spawns an object at **x**, **y**.\
+Last parameter determines if the object is solid or not.\
+The graphic must be in **textures\sprites**
+- **RCEngine.SpawnEntity(\<x\>, \<y\>, "\<entity\>")**
+  - Spawns an entity at **x**, **y**.\
+**Returns:** _EntityInfo_
+- **RCEngine.RemoveObject(\<x\>, \<y\>)**
+  - Deletes the object at **x**, **y**.
+- **RCEngine.SetObjectTexture(\<x\>, \<y\>, "\<graphic\>")**
+  - Changes the graphic for the object at **x**, **y**.
+- **RCEngine.PlaceWall("\<wall type\>", \<x\>, \<y\>, "\<graphic\>", \<isdoor: true/false\>)**
+  - Places a wall at **x**, **y**.\
+**Note:** This hasn't been tested yet so it might not work.\
+**Wall types:** horizontal, vertical, block.
+- **RCEngine.RemoveWall("\<wall type\>", \<x\>, \<y\>)**
+  - Places a wall at **x**, **y**.\
+**Note:** This hasn't been tested yet so it might not work.\
+**Wall types:** horizontal, vertical, block.
+- **RCEngine.ChangeWallTexture("\<wall type\>", \<x\>, \<y\>, "\<graphic\>")**
+  - Changes the wall texture at **x**, **y**.\
+**Note:** This hasn't been tested yet so it might not work.\
+**Wall types:** horizontal, vertical, block.
