@@ -2,12 +2,12 @@ Entities are defined the same way as weapons.
 
 There's a few things to keep in mind:
 - A monster requires a minimum set of states
-  - **Spawn**: This should define a looping 'idle' sequence. This sequence has to call A_Look repeatedly so that the monster can react to players.
-  - **See**: This defines a looping walking sequence. This sequence has to call A_Chase so that the monster can walk around and do things.
+  - **Spawn**: This should define a looping 'idle' sequence. This sequence has to call A_Look repeatedly so that the entity can react to players.
+  - **See**: This defines a looping walking sequence. This sequence has to call A_Chase so that the entity can walk around and do things.
   - **Attack**: This defines a far attack sequence.
-  - **Death**: This is called when the monster's health goes below zero.
+  - **Death**: This is called when the entity's health goes below zero.
 
-You can also define one optional state, **Pain** state which makes the monster react to being attacked
+You can also define one optional state, **Pain** state which makes the entity react to being attacked
 
 You need to make a new folder in the "entites" folder and rename it to your entity's name. I'll use 'Guard' as an example.\
 Then in the folder make a file called "entity.rcdef" and a folder called "sprites".\
