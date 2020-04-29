@@ -37,3 +37,13 @@ An instruction changes how the next elements will be treated.
   - "label" assigns a textual selector to open "menu block reference" menu
 * **Submenu "\<label\>", "\<menu block reference\>"**
   - Same as TextItem
+
+## Engine Commands
+* **quit**
+  - Quits the engine.
+* **new \<map\>**
+  - Starts a new game and loads the specified map (Any previous saves will be deleted).
+* **continue**
+  - Continues the game from the last save.
+* **map \<map\>**
+  - Starts a map without loading the last save.
