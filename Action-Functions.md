@@ -15,7 +15,7 @@ This is a list of all action functions that you can use.
 - **A_PlaySound("\<sound name\>", \<channel\>)**
   - Plays a sound on a specified channel. Channel Range: 1-32.
 - **A_PlaySoundRandom("\<sound name\>", \<min\>, \<max\>)**
-  - Plays a sound on a random channel between <min> and <max>. Channel Range: 1-32.
+  - Plays a sound on a random channel between \<min\> and \<max\>. Channel Range: 1-32.
 - **A_JumpIfNoAmmo("\<state\>")**
   - Enters the specified state if the weapon has no ammo.
 - **A_WeaponOffset(\<x\>, \<y\>)**
@@ -25,10 +25,10 @@ This is a list of all action functions that you can use.
 - **A_TakeWeapon("\<weapon\>")**
   - Takes the specified weapon from the player if he has one.
 - **A_GiveAmmo("\<ammo type\>", \<amount\>)**
-  - Give the <amount> of <ammo type> to the player.
+  - Give the \<amount\> of \<ammo type\> to the player.
 - **A_TakeAmmo("\<ammo type\>", \<amount\>)**
-  - Take <amount> of <ammo type> from the player.
+  - Take \<amount\> of \<ammo type\> from the player.
 - **A_JumpIfAmmo("\<ammo type\>", \<amount\>, "\<state\>")**
-  - Enters the specified state if the player has at least <amount> of <ammo type>.
+  - Enters the specified state if the player has at least \<amount\> of <ammo type>.
 - **A_JumpIfWeapon("\<weapon\>", "\<state\>")**
-  - Enters the specified state if the player has the weapon <weapon>.
+  - Enters the specified state if the player has the weapon \<weapon\>.
