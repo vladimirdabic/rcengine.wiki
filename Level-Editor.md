@@ -17,6 +17,7 @@ There are multiple tabs from which you can make changes to the level
 
 # General
 Here you can change the floor and ceiling colors, the music that plays in the level and the starting weapon.
+
 ![](https://github.com/vladimirdabic/rcengine/blob/master/wikipng/RCEditor_Beta_Mfo8x1Z4fw.png)
 
 Make sure to click Save or the changes won't be saved!
