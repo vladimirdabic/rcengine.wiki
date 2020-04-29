@@ -40,7 +40,8 @@ This is a list of all action functions that you can use.\
     - **ALERT_NEARBY**
       - Alerts all nearby entities if the current entity spots the player
 - **A_Chase**
-  - This is the standard walking function which has to be used in the walking frames of an entity. Typically, it is used in the "See" state or a custom equivalent.
+  - This is the standard walking function which has to be used in the walking frames of an entity. Typically, it is used in the "See" state or a custom equivalent.\
+If the entity can see its target (player) it will go towards him and change to the attack state from time to time.
 - **A_EntityAttack**
   - Performs an attack on the current target (player), dealing the amount of damage specified in the entity's properties.
 - **A_Scream**
@@ -52,7 +53,9 @@ This is a list of all action functions that you can use.\
 - **A_AlertNearby**
   - Alerts nearby entities in range.
 - **A_Wander(FLAGS)**
-  - Makes the entity wander around, flag list:
+  - Makes the entity wander around.\
+If the entity hits a wall it will bounce.\
+Flag list:
     - **NORANDOMTURN**
       - Prevents the entity from turning randomly.
 - **A_SetSpeed(\<speed\>)**
