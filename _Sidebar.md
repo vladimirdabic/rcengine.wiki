@@ -6,3 +6,4 @@
 * [RC Definitions](https://github.com/vladimirdabic/rcengine/wiki/RC-Definitions)
 * [Defining Menus](https://github.com/vladimirdabic/rcengine/wiki/Defining-new-menus)
 * [Defining Weapons](https://github.com/vladimirdabic/rcengine/wiki/Defining-weapons)
+* [Defining Entities](https://github.com/vladimirdabic/rcengine/wiki/Creating-entities)
