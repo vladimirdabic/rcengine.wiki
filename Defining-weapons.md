@@ -69,7 +69,7 @@ First off is the Ready state
       PSIDLE A 1 A_WeaponReady
       Loop
 ```
-This state will be entered when the weapon has been selected. The action A_WeaponReady tells RCEngine that the weapon is ready, ie. it can fire, be deselected, and freely bob. The sprite, PSIDLEA, is the image of the shotgun when it's not doing anything.
+This state will be entered when the weapon has been selected. The action A_WeaponReady tells RCEngine that the weapon is ready, ie. it can fire, be deselected, and freely bob. The sprite, PSIDLEA, is the image of the pistol when it's not doing anything.
 
 ### Fire state
 The Fire state is the state that's entered when the player presses the fire button.
