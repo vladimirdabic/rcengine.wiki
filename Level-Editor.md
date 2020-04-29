@@ -9,6 +9,7 @@ In this part of the editor you can place walls and objects.
 * **Right Click** - Edit object properties/delete wall
 * **Arrow Keys** - Offset Wall/Object placement
 * **WSAD** - Move around in the level
+* **1, 2, 3** - Switch between wall types
 
 ![](https://github.com/vladimirdabic/rcengine/blob/master/wikipng/RCEditor_Beta_hrlLxVcrgG.png)
 
