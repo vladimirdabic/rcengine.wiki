@@ -36,6 +36,7 @@ Weapon "pistol"
   SlotNumber 2
   ShootSound "pistol_fire.wav"
   PickupSound "Ammo.wav"
+  +NoBobbing
   
   States
   {
