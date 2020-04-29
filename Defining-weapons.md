@@ -34,6 +34,8 @@ Now that big chunk of code describes the functions and states of a pistol. Let's
 The format for this line is: `Weapon <WeaponName> [: <inheriting weapon>]`\
 So our weapon is going to be named **pistol**, it will inherit all the properties of the default weapon for RCEngine ("RCWeapon")
 
+You don't need to inherit from RCWeapon since the engine does this automatically if you don't specify an inheriting weapon.
+
 **Note:** The brackets ("{ }") define the start and end of the code block. All the information pertaining to this weapon must be within these brackets.
 
 ### Weapon Properties
