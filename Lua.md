@@ -30,6 +30,12 @@ end)
 - **Update**
   - **Parameters:** _integer_ deltaTime
   - This event is called every frame of the game.
+- **WeaponStateChanged**
+  - **Parameters:** _string_ oldstate, _string_ newstate
+  - This event is called when the current weapon changes state.
+- **TriggerEnter**
+  - **Parameters:** _TriggerInfo_ trigger
+  - This event is called when the player enters a trigger.
 - - - -
 ### Lua Functions
 This is a list of all functions you can call from Lua.
