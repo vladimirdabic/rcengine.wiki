@@ -56,7 +56,7 @@ Next there are various weapon properties, such as the ammo type the weapon uses,
 * `AmmoUse 1` - Tells RCEngine how much ammo to use when firing the weapon.
 * `SlotNumber 2` - Tells RCEngine that the weapon will occupy slot 2. You can have multiple weapons in one slot.
 * `ShootSound "pistol_fire.wav"` - Tells RCEngine what sound to play when A_FireBullet is called.
-* `+NoBobbing` - Tells RCEngine that this weapon shouldn't bob. There are more flags like this in LINK HERE
+* `+NoBobbing` - Tells RCEngine that this weapon shouldn't bob. You can find a list of flags [Here](https://github.com/vladimirdabic/rcengine/wiki/Flags)
 
 ### Weapon States
 These tell RCEngine what is going on and what to do at certain frames. With this method, you are able to make brand new sequences, to brand new weapons.
