@@ -2,6 +2,16 @@ While making a custom weapon in RCEngine is a bit tricky, this guide should help
 
 **Note:** This tutorial uses custom sprites, which are not provided. You should provide sprites with these names or adapt the code to use standard sprite names if you want to actually test this code in RCEngine.
 
+You need to make a new folder in the "weapons" folder and rename it to your weapon's name. I'll use 'pistol' as an example.\
+Then in the folder make a file called "weapon.rcdef" and a folder called "sprites".\
+This is how it should look like:
+- weapons
+  - pistol
+    - sprites
+    - weapon.rcdef
+
+**Note**: When writing the definition for the weapon in weapon.rcdef, the name of the weapon must be the same as the folders name!
+
 ## RCDEF Code
 A basic weapon with RCDEF would look like this:
 ```
@@ -14,6 +24,7 @@ Weapon "pistol" : RCWeapon
   AmmoType "Bullet"
   ShootSound "pistol_fire.wav"
   PickupSound "Ammo.wav"
+  +NoBobbing
   
   States
   {
@@ -45,6 +56,7 @@ Next there are various weapon properties, such as the ammo type the weapon uses,
 * `AmmoUse 1` - Tells RCEngine how much ammo to use when firing the weapon.
 * `SlotNumber 2` - Tells RCEngine that the weapon will occupy slot 2. You can have multiple weapons in one slot.
 * `ShootSound "pistol_fire.wav"` - Tells RCEngine what sound to play when A_FireBullet is called.
+* `+NoBobbing` - Tells RCEngine that this weapon shouldn't bob. There are more flags like this in LINK HERE
 
 ### Weapon States
 These tell RCEngine what is going on and what to do at certain frames. With this method, you are able to make brand new sequences, to brand new weapons.
