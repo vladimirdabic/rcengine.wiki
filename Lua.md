@@ -33,7 +33,7 @@ end)
 - - - -
 ### Lua Functions
 This is a list of all functions you can call from Lua.
-
+- - - -
 **Inventory Functions:**
 - **RCEngine.GiveWeapon("\<weapon\>")**
   - Give the specified weapon to the player.
@@ -49,7 +49,7 @@ Works even if the player doesn't have the weapon.
   - Returns **true** if the player has the specified weapon, otherwise it returns **false**.
 - **RCEngine.GiveAmmo("\<ammo type\>", \<amount\>)**
   - Gives **amount** of **ammo type** to the player.
-
+- - - -
 \
 **HUD Functions:**
 - **RCEngine.SetCrosshair("\<graphic\>")**
@@ -70,7 +70,7 @@ Default viewport size: **853x480**
 - **RCEngine.Hud.SetViewportPosition(\<x\>, \<y\>)**
   - Sets the viewport position to **x**, **y**\
 Default viewport position: **0, 0**
-
+- - - -
 \
 **Player Functions:**
 - **RCEngine.SetHealth(\<number\>)**
@@ -87,7 +87,7 @@ Default player speed is **1.5**. This might be different from game to game.
 **Channel Range:** 1-32.
 - **RCEngine.ActionIsDown("\<action\>") or RCEngine.Actions["\<action\>"]**
   - Returns **true** if the action is down, otherwise returns **false**.
-
+- - - -
 \
 **Weapon Functions:**
 - **RCEngine.SetWeaponState("\<state\>")**
@@ -100,7 +100,16 @@ The bullet does the same damage as the player's current weapon.\
 **Default range:** 150.
 - **RCEngine.GetWeaponInfo("\<weapon\>")**
   - **Returns:** _WeaponInfo_
-
+- - - -
+\
+**Entity Functions:**
+- **RCEngine.GetEntityWorldInfo(\<rcid\>)**
+  - **Returns:** _EntityInfo_\
+The **rcid** can be a string referencing an entity with the ID of that string\
+It can also be a number that the engine passes to you.
+- **RCEngine.GetAllEntities()**
+  - **Returns:** _table_(_EntityInfo_)
+- - - -
 \
 **Level Functions:**
 - **RCEngine.SpawnWeapon(\<x\>, \<y\>, "\<weapon\>", "\<graphic\>")**
@@ -134,3 +143,13 @@ The graphic must be in **textures\sprites**
   - Changes the wall texture at **x**, **y**.\
 **Note:** This hasn't been tested yet so it might not work.\
 **Wall types:** horizontal, vertical, block.
+- - - -
+\
+**Other:**
+- **RCEngine.OpenMenu("\<menu\>")**
+  - Opens the specified menu.
+- **RCEngine.LoadMap("\<map\>", \<save: true/false\>)**
+  - Loads the specified map.\
+If **save** is **true** then it will save player's data, if not it won't save anything.
+
+
