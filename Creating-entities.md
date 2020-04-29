@@ -9,6 +9,16 @@ There's a few things to keep in mind:
 
 You can also define one optional state, **Pain** state which makes the monster react to being attacked
 
+You need to make a new folder in the "entites" folder and rename it to your entity's name. I'll use 'Guard' as an example.\
+Then in the folder make a file called "entity.rcdef" and a folder called "sprites".\
+This is how it should look like:
+- weapons
+  - Guard
+    - sprites
+    - entity.rcdef
+
+**Note**: When writing the definition for the entity in entity.rcdef, the name of the entity must be the same as the folders name!
+
 This is an example of a properly defined entity. In this case it's an enemy.
 ```
 Entity "Guard"
