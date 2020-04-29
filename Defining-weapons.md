@@ -66,7 +66,7 @@ These tell RCEngine what is going on and what to do at certain frames. With this
   - **\<Sprite\>** is the name of the sprite name.
   - **\<Frame\>** is the letter that follows. If you specify more than one letter, the <Action> and <Duration> will be repeated for every frame (one for each letter).
   - **\<Duration\>** is for how long should the frame be visible.
-  - **\<Action\>** is an optional function that will be executed.
+  - **\<Action\>** is an optional [function](https://github.com/vladimirdabic/rcengine/wiki/Action-Functions) that will be executed.
 * There are also several special commands you can execute:
   - **Loop** - Loops the entire state.
   - **Stop** - Stops animating the weapon. If the last displayed frame will be displayed forever.
