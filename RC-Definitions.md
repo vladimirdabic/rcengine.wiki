@@ -1,4 +1,4 @@
-# What is RC Definitions?
+## What is RC Definitions?
 RC Definitions (RCDEF) is a text-format which allows one to define weapons, entities, and other stuff that can be placed in a level.
 
 This is basically a copy of Doom's DECORATE text-format. RCDEF is really similar to DECORATE so if you ever did Doom modding you'll easily be able to add stuff into the engine.
@@ -7,7 +7,7 @@ Every RCEngine game has a **rcdefinitions.rcdef** file which is read before ever
 
 You can also define entities and weapons in this file but I don't recommend it.
 
-# Why was this added?
+## Why was this added?
 This was added since using JSON files to make weapons and entities is not really clean in my opinion. And it wasn't customizable as RCDEF.
 
 Here's how you defined a weapon with JSON:
