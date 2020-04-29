@@ -44,6 +44,7 @@ These are all case-sensitive!
   - Current frame of the state.
 - - - -
 ### StateInfo
+Currently, this is only used by weapons.
 - **name**
   - State name.
 - **frame**
