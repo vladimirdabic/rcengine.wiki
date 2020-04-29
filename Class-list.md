@@ -1,0 +1,98 @@
+- - - -
+This is a list of Lua classes defined for RCEngine
+- - - -
+### WeaponInfo
+- **name**
+  - Weapon's name.
+- **damage**
+  - How much damage it deals.
+- **ammo_give**
+  - How much ammo it gives.
+- **ammo_take**
+  - How much ammo it takes when firing.
+- **ammo_type**
+  - What ammo type it uses. 
+- **slot**
+  - What slot it's in.
+- **ammo**
+  - How much ammo it currently has.
+- - - -
+### EntityInfo
+- **name**
+  - Entity's name.
+- **health**
+  - Entity's health.
+- **x**
+  - Entity's X position.
+- **y**
+  - Entity's Y position.
+- **alert**
+  - Current alert value, used by the engine, cannot be modified.
+- **playervisible**
+  - **0** - Entity cannot see the player.\
+**1** - Entity can see the player.
+- **rcid**
+  - Entity's RCEngine ID, this cannot be modified.
+- **id**
+  - Entity's ID, the ID can be changed from the level editor.
+- **state**
+  - Entity's current state.
+- **angle**
+  - Entity's current facing angle.
+- **animationframe**
+  - Current frame of the state.
+- - - -
+### StateInfo
+- **name**
+  - State name.
+- **frame**
+  - Current Letter (frame).
+- **tick**
+  - How much ticks is left until next frame.
+- **line**
+  - Current line in the state.
+- - - -
+### HudImage
+- **id**
+  - Image's RCEngine ID, cannot be changed.
+- **Image**
+  - Current displayed graphic.
+- **x**
+  - X position on the HUD.
+- **y**
+  - Y position on the HUD.
+- **SetImage("\<graphic\>")**
+  - Changes the currently displayed graphic to the specified graphic.\
+The graphic must be in **textures\hud**
+- **Destroy()**
+  - Gets rid of the image from the HUD.
+- **SetPosition(\<x\>, \<y\>)**
+  - Changes the position of the image to **x**, **y**.\
+Top-Left is 0, 0
+- - - -
+### HudText
+- **id**
+  - Image's RCEngine ID, cannot be changed.
+- **Text**
+  - Current displayed text.
+- **Font**
+  - Text Font.
+- **x**
+  - X position on the HUD.
+- **y**
+  - Y position on the HUD.
+- **SetText("\<text\>")**
+  - Changes the currently displayed text to the specified text.
+- **Destroy()**
+  - Gets rid of the text from the HUD.
+- **SetPosition(\<x\>, \<y\>)**
+  - Changes the position of the text to **x**, **y**.\
+Top-Left is 0, 0
+- **SetFont("\<font name\>")**
+  - Changes the current font to the specified one.
+- **SetFontSize(\<size\>)**
+  - Changes the font size to the specified size.
+- **SetColor(\<red\>, \<green\>, \<blue\>)**
+  - Changes the text's color.
+- - - -
+
