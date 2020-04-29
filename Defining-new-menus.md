@@ -1,4 +1,5 @@
-To edit menus for your game you can open the **menu.rcdef** file.
+To edit menus for your game you can open the **menu.rcdef** file.\
+You must have a menu called "Main" since that is the first menu that will be loaded when opening your game!
 
 This is the basic syntax:
 ```
@@ -38,7 +39,7 @@ An instruction changes how the next elements will be treated.
 * **Submenu "\<label\>", "\<menu block reference\>"**
   - Same as TextItem
 
-## Engine Commands
+### Engine Commands
 * **quit**
   - Quits the engine.
 * **new \<map\>**
@@ -47,3 +48,19 @@ An instruction changes how the next elements will be treated.
   - Continues the game from the last save.
 * **map \<map\>**
   - Starts a map without loading the last save.
+
+### Examples
+This example defines a new menu with a slider to change the volume and a option to change fullscreen mode with a optionvalue.
+```
+ListMenu "My Settings"
+{
+  Slider "Volume", "volume", 0, 100, 1
+  Option "Fullscreen", "fullscreen", "NewOnOff"
+}
+
+OptionValue "NewOnOff"
+{
+  false, "It's off :("
+  true, "It's on!"
+}
+```
