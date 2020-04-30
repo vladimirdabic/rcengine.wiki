@@ -33,7 +33,7 @@ An instruction changes how the next elements will be treated.
 * **Option "\<label\>", "\<EVAR\>", "\<OptionValue reference\>"**
   - Allows you to set an engine variable to different values, using an OptionValue block as a reference to give names to these values. "OnOff" will work for a default two switch toggle without having to make a new definition.
 * **Slider "\<label\>", "\<EVAR\>", \<minimum\>, \<maximum\>, \<inc\>**
-  - Allows you to set an engine variable to a range of values between <min> and <max>, using steps of <inc> units.
+  - Allows you to set an engine variable to a range of values between **min** and **max**, using steps of **inc**.
 * **Command "\<label\>", "\<command\>"**
   - Calls an engine command. For the list of engine commands scroll down.
 * **TextItem "\<label\>", "\<menu block reference\>"**
