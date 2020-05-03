@@ -36,7 +36,8 @@ This is a list of all action functions that you can use.\
 
 ### Entity Actions
 - **A_Look(FLAGS)**
-  - You don't have to specify any flags. Here's a list of flags you can use:
+  - Looks for the player, if it detects the player the entity enters the "**See**" state.\
+You don't have to specify any flags. Here's a list of flags you can use:
     - **ALERT_NEARBY**
       - Alerts all nearby entities if the current entity spots the player
 - **A_Chase**
