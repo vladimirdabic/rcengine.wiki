@@ -7,7 +7,7 @@
 * [Defining Menus](https://github.com/vladimirdabic/rcengine/wiki/Defining-new-menus)
 * [Defining Weapons](https://github.com/vladimirdabic/rcengine/wiki/Defining-weapons)
 * [Defining Entities](https://github.com/vladimirdabic/rcengine/wiki/Creating-entities)
-* [Defining projectiles](https://github.com/vladimirdabic/rcengine/wiki/Defining-Projectiles)
+* [Defining Projectiles](https://github.com/vladimirdabic/rcengine/wiki/Defining-Projectiles)
 ## Lua
 * [Game Events & Functions](https://github.com/vladimirdabic/rcengine/wiki/Lua)
 * [Class list](https://github.com/vladimirdabic/rcengine/wiki/Class-list)
