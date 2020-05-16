@@ -67,3 +67,5 @@ Flag list:
   - Plays a sound on a random channel between \<min\> and \<max\>. Channel Range: 1-32.
 - **A_LockDirection(optional:\<direction\>)**
   - If a direction is specified it has to be from 0 - 7. It will lock the entity's animation direction to the specified direction. If no direction is specified it unlocks the direction.
+- **A_EntityProjectile("\<projectile entity\>")**
+  - Fires a projectile from the entity's position.
