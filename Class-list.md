@@ -18,7 +18,8 @@ These are all case-sensitive!
 - **ammo**
   - How much ammo it currently has.
 - - - -
-### EntityInfo
+### Entity
+#### Entity info
 - **name**
   - Entity's name.
 - **health**
@@ -42,6 +43,20 @@ These are all case-sensitive!
   - Entity's current facing angle.
 - **animationframe**
   - Current frame of the state.
+#### Entity functions
+- **Remove()**
+  - Removes the entity from the level.
+- **SetState("State Name")**
+  - Changes the entity state.
+- **SetDirection(dir)**
+  - Direction must be a number from 0 to 7.
+- **SetAngle(angle)**
+  - This gets rounded down to 0-7 so there's no point in using it.
+- **SetPosition(x, y)**
+  - Changes the position of the entity.\
+    The X, Y coorinates are in tiles.
+- **LookAt(x, y)**
+  - Makes the entity look towards the coordinates.
 - - - -
 ### StateInfo
 Currently, this is only used by weapons.
