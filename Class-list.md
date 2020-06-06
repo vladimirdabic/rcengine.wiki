@@ -19,7 +19,6 @@ These are all case-sensitive!
   - How much ammo it currently has.
 - - - -
 ### Entity
-#### Entity info
 - **name**
   - Entity's name.
 - **health**
@@ -43,7 +42,6 @@ These are all case-sensitive!
   - Entity's current facing angle.
 - **animationframe**
   - Current frame of the state.
-#### Entity functions
 - **Remove()**
   - Removes the entity from the level.
 - **SetState("State Name")**
