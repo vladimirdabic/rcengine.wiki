@@ -109,12 +109,13 @@ The bullet does the same damage as the player's current weapon.\
 - - - -
 \
 **Entity Functions:**
-- **RCEngine.GetEntityWorldInfo(\<rcid\>)**
-  - **Returns:** _EntityInfo_\
+- **RCEngine.GetEntity(\<rcid\>)**
+  - **Returns:** _Entity_\
 The **rcid** can be a string referencing an entity with the ID of that string\
-It can also be a number that the engine passes to you.
+It can also be a number that the engine passes to you.\
+The old name for this function was `GetEntityWorldInfo` this was changed in 1.5.0
 - **RCEngine.GetAllEntities()**
-  - **Returns:** _table_(_EntityInfo_)
+  - **Returns:** _table_(_Entity_)
 - - - -
 \
 **Level Functions:**
