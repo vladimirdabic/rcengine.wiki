@@ -47,9 +47,9 @@ These are all case-sensitive!
 - **SetState("State Name")**
   - Changes the entity state.
 - **SetDirection(dir)**
-  - Direction must be a number from 0 to 7.
+  - Direction must be a number from 0 to 31.
 - **SetAngle(angle)**
-  - This gets rounded down to 0-7 so there's no point in using it.
+  - This gets rounded down to 0-31 so there's no point in using it.
 - **SetPosition(x, y)**
   - Changes the position of the entity.\
     The X, Y coorinates are in tiles.
