@@ -21,3 +21,7 @@ I don't recommend using this on entities that can move as it can cause glitches.
 - **NoLock**
   - By default the engine locks the rotations to 0 when the entity enters one of these states: **Death**, **Pain**, **Attack**.\
 When this flag is set the entity won't lock it's rotation.
+- **NoHitBox**
+  - Enables no hitbox for entities, this means you cannot shoot the entity.
+- **Projectile**
+  - This flag actually does nothing yet.
