@@ -11,6 +11,7 @@
 ## Lua
 * [Game Events & Functions](https://github.com/vladimirdabic/rcengine/wiki/Lua)
 * [Class list](https://github.com/vladimirdabic/rcengine/wiki/Class-list)
+* [GUI System](https://github.com/vladimirdabic/rcengine/wiki/The-GUI-System)
 ## Other
 * [Action functions](https://github.com/vladimirdabic/rcengine/wiki/Action-Functions)
 * [Flags](https://github.com/vladimirdabic/rcengine/wiki/Flags)
