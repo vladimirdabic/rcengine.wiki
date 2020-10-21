@@ -79,6 +79,9 @@ Default viewport size: **853x480**
 - **RCEngine.Hud.SetViewportPosition(\<x\>, \<y\>)**
   - Sets the viewport position to **x**, **y**\
 Default viewport position: **0, 0**
+- **RCEngine.Menu()**
+  - Creates a menu instance that can hold and control HUD objects.\
+**Returns**: _Menu_
 - - - -
 \
 **Player Functions:**
