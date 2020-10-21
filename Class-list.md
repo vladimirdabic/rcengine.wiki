@@ -87,7 +87,7 @@ Top-Left is 0, 0
 - - - -
 ### HudText
 - **id**
-  - Image's RCEngine ID, cannot be changed.
+  - Text's RCEngine ID, cannot be changed.
 - **Text**
   - Current displayed text.
 - **font**
@@ -109,6 +109,29 @@ Top-Left is 0, 0
   - Changes the font size to the specified size.
 - **SetColor(\<red\>, \<green\>, \<blue\>)**
   - Changes the text's color.
+- - - -
+### HudButton
+- **id**
+  - Button's RCEngine ID, cannot be changed.
+- **Text**
+  - A reference to a _HudText_ object.\
+The button uses a HudText object for displaying the button text.
+- **x**
+  - X position on the HUD.
+- **y**
+  - Y position on the HUD.
+- **Destroy()**
+  - Gets rid of the button from the HUD.
+- **SetPosition(\<x\>, \<y\>)**
+  - Changes the position of the button to **x**, **y**.\
+Top-Left is 0, 0
+- **SetColor(\<red\>, \<green\>, \<blue\>)**
+  - Changes the button's background color.
+- **SetImage(\<graphic\>)**
+  - Changes the button's background to an image.\
+The graphic must be in the folder **textures\hud**
+- **MouseIsOver()**
+  - Returns **true** if the mouse pointer is over the button otherwise it returns **false**.
 - - - -
 ### TriggerInfo
 - **action**
