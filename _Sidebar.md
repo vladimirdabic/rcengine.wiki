@@ -15,3 +15,4 @@
 * [Action functions](https://github.com/vladimirdabic/rcengine/wiki/Action-Functions)
 * [Flags](https://github.com/vladimirdabic/rcengine/wiki/Flags)
 * [Trigger actions](https://github.com/vladimirdabic/rcengine/wiki/Triggers)
+* [Patch notes](https://github.com/vladimirdabic/rcengine/wiki/Patch-Notes)
