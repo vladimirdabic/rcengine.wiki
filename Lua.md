@@ -25,7 +25,7 @@ end)
   - **Parameters:** _string_ map
   - This event is called when the map loads.
 - **EntityStateChanged**
-  - **Parameters:** _EntityInfo_ entity, _string_ oldstate
+  - **Parameters:** _Entity_ entity, _string_ oldstate
   - This event is called when an entity changes state.
 - **Update**
   - **Parameters:** _integer_ deltaTime
