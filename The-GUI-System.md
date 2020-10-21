@@ -1,5 +1,5 @@
 The GUI system allows the user to make custom in game menus.\
-This page has an example, all the GUI related functions are documented under the "GUI" part of the Lua documentation.
+This page has an example, all the GUI related functions are documented under the "HUD" part of the Lua documentation.
 - - - -
 ### Example
 ```lua
