@@ -139,7 +139,7 @@ Last parameter determines if the object is solid or not.\
 The graphic must be in **textures\sprites**
 - **RCEngine.SpawnEntity(\<x\>, \<y\>, "\<entity\>")**
   - Spawns an entity at **x**, **y**.\
-**Returns:** _EntityInfo_
+**Returns:** _Entity_
 - **RCEngine.RemoveObject(\<x\>, \<y\>)**
   - Deletes the object at **x**, **y**.
 - **RCEngine.SetObjectTexture(\<x\>, \<y\>, "\<graphic\>")**
