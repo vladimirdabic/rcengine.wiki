@@ -70,6 +70,9 @@ The graphic must be in the folder **textures\hud**\
 - **RCEngine.Hud.Text(\<x\>, \<y\>, "\<text\>")**
   - Places text on the HUD.\
 **Returns:** _HudText_
+- **RCEngine.Hud.Button(\<x\>, \<y\>, \<width\>, \<height\>, \<button text\>)**
+  - Places a button on the HUD.\
+**Returns**: _HudButton_
 - **RCEngine.Hud.SetViewportSize(\<width\>, \<height\>)**
   - Sets the viewport size to the specified size.\
 Default viewport size: **853x480**
