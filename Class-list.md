@@ -132,6 +132,24 @@ Top-Left is 0, 0
 The graphic must be in the folder **textures\hud**
 - **MouseIsOver()**
   - Returns **true** if the mouse pointer is over the button otherwise it returns **false**.
+- **OnClick(\<function\>)**
+  - Assigns a function to the button's on click handler.
+- - - -
+### Menu
+- **open**
+  - Is the menu open? (true/false).
+- **elements**
+  - Table that holds all of the menu's elements.
+- **Open()**
+  - Opens the menu.
+- **Close()**
+  - Closes the menu.
+- **AddElement(\<_HudElement_\>)**
+  - Adds a hud element to the menu.
+- **OnOpen(\<function\>)**
+  - Assigns a function to the menu's on open handler.
+- **OnClose(\<function\>)**
+  - Assigns a function to the menu's on close handler.
 - - - -
 ### TriggerInfo
 - **action**
