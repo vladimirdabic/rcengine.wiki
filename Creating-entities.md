@@ -1,7 +1,7 @@
 Entities are defined the same way as weapons.
 
 There's a few things to keep in mind:
-- A monster requires a minimum set of states
+- An entity requires a minimum set of states
   - **Spawn**: This should define a looping 'idle' sequence. This sequence has to call A_Look repeatedly so that the entity can react to players.
   - **See**: This defines a looping walking sequence. This sequence has to call A_Chase so that the entity can walk around and do things.
   - **Attack**: This defines a far attack sequence.
